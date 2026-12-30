@@ -8,7 +8,7 @@ import { cx, hasText, hexToRgb } from '../../lib/utils';
  *  - "stacked":    responsive vertical card for mobile / reduced motion
  */
 export default function ShowcasePanel({ app, index, total, variant = 'horizontal' }) {
-  const accent = app.accentColor || '#22D3EE';
+  const accent = app.accentColor || '#D02626';
   const accentRgb = hexToRgb(accent);
   const description = hasText(app.description) ? app.description.trim() : '';
   const number = String(index + 1).padStart(2, '0');
@@ -28,7 +28,7 @@ export default function ShowcasePanel({ app, index, total, variant = 'horizontal
   const indexWatermark = (
     <span
       aria-hidden="true"
-      className="pointer-events-none absolute bottom-1 right-4 select-none font-display text-[7rem] font-semibold leading-none tracking-[-0.09em] text-white/[0.035] sm:text-[9rem]"
+      className="pointer-events-none absolute bottom-1 right-4 select-none font-display text-[7rem] font-semibold leading-none tracking-[-0.09em] text-mist/[0.04] sm:text-[9rem]"
     >
       {number}
     </span>
@@ -37,7 +37,7 @@ export default function ShowcasePanel({ app, index, total, variant = 'horizontal
   const copy = (
     <>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        <span className="glass-chip inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-mist/75">
+        <span className="glass-chip inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-secondary">
           <span
             aria-hidden="true"
             className="h-1.5 w-1.5 rounded-full"
@@ -45,8 +45,8 @@ export default function ShowcasePanel({ app, index, total, variant = 'horizontal
           />
           {app.group}
         </span>
-        <span className="text-[0.66rem] font-semibold uppercase tracking-[0.2em] text-mist/35">
-          {number} <span className="text-mist/20">/</span> {totalLabel}
+        <span className="text-[0.66rem] font-semibold uppercase tracking-[0.2em] text-muted">
+          {number} <span className="text-muted/60">/</span> {totalLabel}
         </span>
       </div>
 
@@ -65,7 +65,7 @@ export default function ShowcasePanel({ app, index, total, variant = 'horizontal
         className={cx(
           'mt-4 max-w-md leading-relaxed',
           variant === 'horizontal' ? 'text-[0.94rem] xl:text-base' : 'text-[0.95rem] sm:text-base',
-          description ? 'text-mist/65' : 'italic text-mist/42',
+          description ? 'text-secondary' : 'italic text-muted',
         )}
       >
         {description || 'Description coming soon.'}
@@ -106,7 +106,7 @@ export default function ShowcasePanel({ app, index, total, variant = 'horizontal
       {indexWatermark}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent"
+        className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-mist/25 to-transparent"
       />
 
       <div className="relative z-10 grid h-full w-full grid-cols-[minmax(0,0.82fr)_minmax(0,1fr)] items-center gap-6 xl:gap-10">

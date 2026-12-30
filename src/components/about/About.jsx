@@ -114,7 +114,7 @@ export default function About() {
               <h2 className="mt-5 text-balance font-display text-[clamp(2.5rem,5.4vw,5.2rem)] font-semibold leading-[0.94] tracking-[-0.055em] text-mist">
                 Built with <span className="text-gradient-soft">intention.</span>
               </h2>
-              <p className="about-intro-copy mt-5 max-w-md text-base leading-relaxed text-mist/55">
+              <p className="about-intro-copy mt-5 max-w-md text-base leading-relaxed text-secondary">
                 A few placeholder notes on how we work — ready to be replaced with
                 the real {siteConfig.brand} story.
               </p>
@@ -127,16 +127,16 @@ export default function About() {
                   key={point.title}
                   delay={index * 0.05}
                   y={24}
-                  className="about-static-point border-t border-white/10 py-7 first:border-t-0 first:pt-0 last:pb-0"
+                  className="about-static-point border-t border-line py-7 first:border-t-0 first:pt-0 last:pb-0"
                 >
                   <div>
-                    <span className="about-point-index font-display text-sm font-semibold tracking-[0.1em] text-cyan-300/70">
+                    <span className="about-point-index font-display text-sm font-semibold tracking-[0.1em] text-muted">
                       {numberLabel(index)}
                     </span>
                     <h3 className="mt-2 text-balance font-display text-[clamp(1.6rem,3vw,2.35rem)] font-semibold leading-[1.06] tracking-[-0.04em] text-mist">
                       {point.title}
                     </h3>
-                    <p className="mt-3 max-w-xl text-[0.95rem] leading-relaxed text-mist/60 sm:text-base">
+                    <p className="mt-3 max-w-xl text-[0.95rem] leading-relaxed text-secondary sm:text-base">
                       {point.body}
                     </p>
                   </div>
@@ -166,7 +166,7 @@ export default function About() {
           className="pointer-events-none absolute -left-40 top-1/2 h-[34rem] w-[34rem] -translate-y-1/2 rounded-full opacity-60"
           style={{
             background:
-              'radial-gradient(circle, rgba(34,211,238,0.2) 0%, rgba(124,58,237,0.1) 42%, transparent 70%)',
+              'radial-gradient(circle, rgba(208,38,38,0.22) 0%, rgba(208,38,38,0.1) 42%, transparent 70%)',
           }}
         />
         <div
@@ -174,7 +174,7 @@ export default function About() {
           className="pointer-events-none absolute -right-32 top-1/4 h-[30rem] w-[30rem] rounded-full opacity-60"
           style={{
             background:
-              'radial-gradient(circle, rgba(244,114,182,0.16) 0%, rgba(124,58,237,0.1) 42%, transparent 70%)',
+              'radial-gradient(circle, rgba(227,62,62,0.16) 0%, rgba(208,38,38,0.1) 42%, transparent 70%)',
           }}
         />
 
@@ -185,7 +185,7 @@ export default function About() {
               <h2 className="mt-4 text-balance font-display text-[clamp(2.3rem,10.5vw,3.5rem)] font-semibold leading-[0.94] tracking-[-0.055em] text-mist sm:mt-5 sm:text-[clamp(2.6rem,6vw,4.4rem)] lg:text-[clamp(3.4rem,5.3vw,5.2rem)]">
                 Built with <span className="text-gradient-soft">intention.</span>
               </h2>
-              <p className="about-intro-copy mt-5 hidden max-w-md text-sm leading-relaxed text-mist/55 sm:block sm:text-base">
+              <p className="about-intro-copy mt-5 hidden max-w-md text-sm leading-relaxed text-secondary sm:block sm:text-base">
                 A few placeholder notes on how we work — ready to be replaced with
                 the real {siteConfig.brand} story.
               </p>
@@ -199,12 +199,12 @@ export default function About() {
                     <span
                       key={point.title}
                       data-about-dot
-                      className="h-1.5 w-6 rounded-full bg-gradient-to-r from-cyan-300 to-violet-400"
+                      className="h-1.5 w-6 rounded-full bg-gradient-to-r from-accent to-accent-bright"
                       style={{ opacity: index === 0 ? 1 : 0.24 }}
                     />
                   ))}
                 </div>
-                <span className="text-[0.64rem] font-semibold uppercase tracking-[0.22em] text-mist/36">
+                <span className="text-[0.64rem] font-semibold uppercase tracking-[0.22em] text-muted">
                   Scroll to move through
                 </span>
               </div>
@@ -221,19 +221,19 @@ export default function About() {
                   data-about-step
                   className="absolute inset-0 flex flex-col justify-center"
                 >
-                  <span className="about-point-index hidden font-display text-[clamp(3rem,5vw,4.75rem)] font-semibold leading-none tracking-[-0.05em] text-white/[0.09] sm:block">
+                  <span className="about-point-index hidden font-display text-[clamp(3rem,5vw,4.75rem)] font-semibold leading-none tracking-[-0.05em] text-mist/[0.09] sm:block">
                     {numberLabel(index)}
                   </span>
                   <h3 className="mt-0 text-balance font-display text-[clamp(1.9rem,8vw,2.5rem)] font-semibold leading-[1.04] tracking-[-0.045em] text-mist sm:mt-3 sm:text-[clamp(1.9rem,3.4vw,2.85rem)]">
                     {point.title}
                   </h3>
-                  <p className="mt-3 max-w-xl text-[0.95rem] leading-relaxed text-mist/62 sm:mt-4 sm:text-base lg:text-lg">
+                  <p className="mt-3 max-w-xl text-[0.95rem] leading-relaxed text-secondary sm:mt-4 sm:text-base lg:text-lg">
                     {point.body}
                   </p>
 
                   <div className="about-point-footer mt-7 hidden flex-col gap-3.5 sm:flex">
-                    <div className="h-px w-full max-w-md bg-gradient-to-r from-cyan-300/60 via-violet-400/40 to-transparent" />
-                    <span className="text-[0.64rem] font-semibold uppercase tracking-[0.22em] text-mist/35">
+                    <div className="h-px w-full max-w-md bg-gradient-to-r from-accent/70 via-accent-bright/50 to-transparent" />
+                    <span className="text-[0.64rem] font-semibold uppercase tracking-[0.22em] text-muted">
                       Point {numberLabel(index)} of {String(aboutPoints.length).padStart(2, '0')}
                     </span>
                   </div>

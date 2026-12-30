@@ -4,7 +4,7 @@ export function cx(...parts) {
 }
 
 /** Convert a #RRGGBB (or #RGB) hex colour into an "r, g, b" string for rgba(var(--token), a). */
-export function hexToRgb(hex, fallback = '34, 211, 238') {
+export function hexToRgb(hex, fallback = '208, 38, 38') {
   if (typeof hex !== 'string') return fallback;
   let value = hex.trim().replace('#', '');
   if (value.length === 3) {

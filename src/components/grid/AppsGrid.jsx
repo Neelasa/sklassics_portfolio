@@ -19,7 +19,7 @@ export default function AppsGrid() {
               <span className="text-gradient-soft">line-up.</span>
             </h2>
           </div>
-          <p className="max-w-sm text-sm leading-relaxed text-mist/55 sm:text-[0.95rem] lg:pb-1.5">
+          <p className="max-w-sm text-sm leading-relaxed text-secondary sm:text-[0.95rem] lg:pb-1.5">
             Every app in one place. Hover, tap or tab to a card to flip it over —
             descriptions and live links are waiting on the back.
           </p>

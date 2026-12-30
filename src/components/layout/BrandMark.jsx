@@ -13,14 +13,14 @@ export default function BrandMark({ className = '', markOnly = false, markClassN
       <svg
         viewBox="0 0 40 40"
         aria-hidden="true"
-        className={cx('h-9 w-9 shrink-0 drop-shadow-[0_0_18px_rgba(34,211,238,0.28)]', markClassName)}
+        className={cx('h-9 w-9 shrink-0 drop-shadow-[0_0_18px_rgba(208,38,38,0.34)]', markClassName)}
       >
         <defs>
           <linearGradient id={gradientId} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#22D3EE" />
-            <stop offset="0.46" stopColor="#7C3AED" />
-            <stop offset="0.78" stopColor="#F472B6" />
-            <stop offset="1" stopColor="#34D399" />
+            <stop offset="0" stopColor="#EB4747" />
+            <stop offset="0.46" stopColor="#E33E3E" />
+            <stop offset="0.78" stopColor="#D02626" />
+            <stop offset="1" stopColor="#EB4747" />
           </linearGradient>
         </defs>
         <rect x="1" y="1" width="38" height="38" rx="12" fill={`url(#${gradientId})`} />
@@ -31,13 +31,13 @@ export default function BrandMark({ className = '', markOnly = false, markClassN
           height="36.8"
           rx="11.4"
           fill="none"
-          stroke="rgba(245,247,255,0.35)"
+          stroke="rgba(240,242,245,0.38)"
           strokeWidth="1"
         />
         <path
           d="M26.4 13.4c-1.4-2-4-3-6.8-2.5-3.2.6-5 3-4.4 5.4.7 2.4 3.3 3 5.9 3.5 3 .5 5.3 1.3 5.6 3.7.4 2.9-2.6 5.1-6.4 5.2-3.3.1-6-1.1-7.6-3.5"
           fill="none"
-          stroke="#070A1F"
+          stroke="#09101B"
           strokeWidth="3.3"
           strokeLinecap="round"
         />

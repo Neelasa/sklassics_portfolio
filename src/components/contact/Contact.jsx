@@ -5,15 +5,15 @@ import Reveal from '../ui/Reveal';
 
 function ContactRow({ icon, label, value }) {
   return (
-    <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.045] px-3 py-3.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] min-[380px]:px-4 sm:gap-4 sm:px-5 sm:py-4">
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-400/20 via-violet-500/20 to-pink-400/15 text-cyan-100 sm:h-11 sm:w-11">
+    <div className="flex items-center gap-3 rounded-2xl border border-line bg-card px-3 py-3.5 shadow-[inset_0_1px_0_rgba(240,242,245,0.06)] min-[380px]:px-4 sm:gap-4 sm:px-5 sm:py-4">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-line bg-gradient-to-br from-accent/25 via-accent/15 to-accent-bright/20 text-accent-icon sm:h-11 sm:w-11">
         {icon}
       </span>
       <div className="min-w-0">
-        <p className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-mist/38">
+        <p className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-muted">
           {label}
         </p>
-        <p className="mt-1 break-words font-display text-[0.95rem] font-medium tracking-[-0.01em] text-mist/90 sm:text-[1.05rem]">
+        <p className="mt-1 break-words font-display text-[0.95rem] font-medium tracking-[-0.01em] text-mist sm:text-[1.05rem]">
           {value}
         </p>
       </div>
@@ -36,7 +36,7 @@ export default function Contact() {
               className="pointer-events-none absolute -right-24 -top-28 h-[24rem] w-[24rem] rounded-full"
               style={{
                 background:
-                  'radial-gradient(circle, rgba(244,114,182,0.3) 0%, rgba(124,58,237,0.22) 40%, transparent 70%)',
+                  'radial-gradient(circle, rgba(208,38,38,0.26) 0%, rgba(208,38,38,0.14) 40%, transparent 70%)',
               }}
             />
             <div
@@ -44,12 +44,12 @@ export default function Contact() {
               className="pointer-events-none absolute -bottom-32 -left-24 h-[24rem] w-[24rem] rounded-full"
               style={{
                 background:
-                  'radial-gradient(circle, rgba(34,211,238,0.26) 0%, rgba(52,211,153,0.1) 42%, transparent 70%)',
+                  'radial-gradient(circle, rgba(227,62,62,0.18) 0%, rgba(208,38,38,0.1) 42%, transparent 70%)',
               }}
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent"
+              className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-mist/30 to-transparent"
             />
 
             <div className="relative z-10 grid gap-10 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] lg:items-center lg:gap-16">
@@ -60,7 +60,7 @@ export default function Contact() {
                   <br />
                   <span className="text-gradient-aurora">Let&apos;s build it.</span>
                 </h2>
-                <p className="mt-6 max-w-md text-[0.975rem] leading-relaxed text-mist/62 sm:text-base">
+                <p className="mt-6 max-w-md text-[0.975rem] leading-relaxed text-secondary sm:text-base">
                   Tell us what you&apos;re working on. We&apos;d love to hear about it.
                 </p>
               </div>

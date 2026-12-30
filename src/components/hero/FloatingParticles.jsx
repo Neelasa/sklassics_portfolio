@@ -4,11 +4,11 @@ import usePrefersReducedMotion from '../../hooks/usePrefersReducedMotion';
 import { cx } from '../../lib/utils';
 
 const COLORS = [
-  [34, 211, 238], // cyan
-  [124, 58, 237], // violet
-  [244, 114, 182], // pink
-  [52, 211, 153], // mint
-  [245, 247, 255], // starlight
+  [208, 38, 38], // primary accent
+  [227, 62, 62], // bright accent
+  [235, 71, 71], // icon accent
+  [171, 175, 179], // secondary text
+  [240, 242, 245], // heading white
 ];
 
 /** Pre-render a soft radial sprite per palette colour (fast drawImage blits). */

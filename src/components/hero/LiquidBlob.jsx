@@ -7,7 +7,7 @@ import { siteConfig } from '../../config';
 import { cx } from '../../lib/utils';
 
 /**
- * Hero centrepiece: a liquid-morphing aurora blob built from layered gradients,
+ * Hero centrepiece: a liquid-morphing red blob built from layered gradients,
  * tilted orbit rings, drifting droplets and floating glass chips. CSS animations
  * are paused whenever the blob leaves the viewport or reduced motion is on.
  */
@@ -41,12 +41,12 @@ export default function LiquidBlob() {
       <span className="liquid-drop liquid-drop--three" />
 
       <div className="liquid-chip liquid-chip--mobile glass-chip">
-        <Smartphone size={15} strokeWidth={2} className="text-cyan-300" />
+        <Smartphone size={15} strokeWidth={2} className="text-accent-icon" />
         <span>Mobile</span>
       </div>
 
       <div className="liquid-chip liquid-chip--web glass-chip">
-        <Globe2 size={15} strokeWidth={2} className="text-violet-300" />
+        <Globe2 size={15} strokeWidth={2} className="text-accent-icon" />
         <span>Web</span>
       </div>
 
@@ -55,7 +55,7 @@ export default function LiquidBlob() {
         <span className="font-display text-base font-semibold tracking-[-0.03em] text-mist sm:text-lg">
           {siteConfig.brand}
         </span>
-        <span className="text-[0.58rem] font-semibold uppercase tracking-[0.22em] text-mist/50 sm:text-[0.62rem]">
+        <span className="text-[0.58rem] font-semibold uppercase tracking-[0.22em] text-secondary sm:text-[0.62rem]">
           App studio
         </span>
       </div>

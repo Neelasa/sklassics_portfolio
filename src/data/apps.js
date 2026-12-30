@@ -16,7 +16,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#22D3EE',
+    accentColor: '#D02626',
   },
   {
     name: 'Townzy Seller',
@@ -24,7 +24,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#7C3AED',
+    accentColor: '#E33E3E',
   },
   {
     name: 'Townzy Go',
@@ -32,7 +32,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#34D399',
+    accentColor: '#EB4747',
   },
   {
     name: 'Townzy Pro',
@@ -40,7 +40,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#F472B6',
+    accentColor: '#D02626',
   },
   {
     name: 'Townzy Desk',
@@ -48,7 +48,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#22D3EE',
+    accentColor: '#E33E3E',
   },
   {
     name: 'One More Ride',
@@ -56,7 +56,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#F472B6',
+    accentColor: '#EB4747',
   },
   {
     name: 'One More Ride Captain',
@@ -64,7 +64,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#7C3AED',
+    accentColor: '#D02626',
   },
   {
     name: 'My Lead Control',
@@ -72,7 +72,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#34D399',
+    accentColor: '#E33E3E',
   },
   {
     name: 'Hanuman Cars',
@@ -80,7 +80,7 @@ export const apps = [
     description: '',
     liveLink: '',
     screenshot: '',
-    accentColor: '#22D3EE',
+    accentColor: '#EB4747',
   },
 ];
 

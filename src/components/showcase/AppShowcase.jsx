@@ -27,18 +27,18 @@ function ShowcaseIntro({ horizontal = false }) {
 
       {horizontal ? (
         <div className="hidden items-center gap-3 pb-1 xl:flex">
-          <span className="glass-chip rounded-full px-4 py-2.5 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-mist/58">
+          <span className="glass-chip rounded-full px-4 py-2.5 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-secondary">
             Scroll to move sideways
           </span>
           <span
             aria-hidden="true"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/12 bg-white/[0.04] text-cyan-200"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-card text-accent-icon"
           >
             <MoveRight size={17} strokeWidth={1.9} />
           </span>
         </div>
       ) : (
-        <p className="max-w-sm pb-1 text-sm leading-relaxed text-mist/55 sm:text-[0.95rem]">
+        <p className="max-w-sm pb-1 text-sm leading-relaxed text-secondary sm:text-[0.95rem]">
           Browse the full line-up one app at a time, grouped into Townzy family,
           Ride and Business.
         </p>
@@ -180,7 +180,7 @@ export default function AppShowcase() {
 
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-12 bg-gradient-to-t from-[#070A1F] to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-12 bg-gradient-to-t from-[#09101B] to-transparent"
         />
       </div>
     </section>

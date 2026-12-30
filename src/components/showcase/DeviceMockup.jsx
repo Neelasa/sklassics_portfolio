@@ -15,7 +15,7 @@ export default function DeviceMockup({ app, index = 0, className = '' }) {
   const reduceMotion = usePrefersReducedMotion();
   const paused = reduceMotion || !inView;
 
-  const accent = app.accentColor || '#22D3EE';
+  const accent = app.accentColor || '#D02626';
   const accentRgb = hexToRgb(accent);
 
   return (

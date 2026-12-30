@@ -1,6 +1,6 @@
 # Sklassics — Portfolio
 
-A single-page portfolio for the Sklassics app studio, showcasing the team's mobile and web apps with a dark aurora / liquid-glass look.
+A single-page portfolio for the Sklassics app studio, showcasing the team's mobile and web apps with a dark navy-and-red / liquid-glass look.
 
 Built with **React 19**, **Vite 8**, **Tailwind CSS 4**, **Framer Motion**, **GSAP ScrollTrigger** and **Lenis**.
 
@@ -19,13 +19,33 @@ Requires Node 20.19+ (or 22.12+) for Vite 8.
 
 | Section | What it does |
 | --- | --- |
-| Hero | Headline with gradient wordmark, liquid-morphing aurora blob, canvas particle haze, scroll parallax, magnetic "View our apps" / "Contact us" buttons. |
+| Hero | Headline with gradient wordmark, liquid-morphing red blob, canvas particle haze, scroll parallax, magnetic "View our apps" / "Contact us" buttons. |
 | Studio (`#about`) | Sticky-pinned heading with four placeholder points that crossfade as you scroll (GSAP ScrollTrigger scrub). Becomes a static list on short viewports and under reduced motion. |
 | App showcase (`#apps`) | Desktop (≥1024px wide and ≥600px tall): a CSS sticky stage holds the viewport while GSAP ScrollTrigger scrubs a horizontal track — one glass panel and animated phone mockup per app. Mobile, tablet, short windows and reduced motion: vertical stack. |
 | All apps (`#all-apps`) | Nine glass flip cards in a 1 / 2 / 3-column grid, with pointer tilt and spotlight. |
 | Contact (`#contact`) | Glass panel with placeholder email/phone and magnetic mailto/tel buttons. |
 
-Global chrome: fixed aurora background, custom cursor (fine pointers on desktop only), scroll progress bar, glass navbar, footer.
+Global chrome: fixed red glow over a deep-navy background, custom cursor (fine pointers on desktop only), scroll progress bar, glass navbar, footer.
+
+## Theme — Navy & Red
+
+The palette lives in `src/index.css` (`@theme` tokens plus component colours) and in the `accentColor` hex values in `src/data/apps.js`:
+
+| Token | Hex | Use |
+| --- | --- | --- |
+| Ink | `#09101B` | Primary page background (deep navy) |
+| Card | `#0E1825` | Card, panel and glass surfaces |
+| Line | `#1E2936` | Borders, dividers and hairlines |
+| Accent | `#D02626` | Button gradient start, glows, progress bar |
+| Accent bright | `#E33E3E` | Button gradient end, hover accents |
+| Icon accent | `#EB4747` | Icons, dots and small highlights |
+| Heading | `#F0F2F5` | Headings and emphasised copy |
+| Secondary text | `#ABAFB3` | Body copy |
+| Muted text | `#7B8C9D` | Labels and fine print |
+
+Primary buttons use a left-to-right gradient from `#D02626` to `#E33E3E` with pure white text/icons (`.btn--primary`). Blue, purple and cyan are never used as accents — the navy tones are backgrounds and borders only.
+
+Readability rules: red is never used for small body copy on the dark background — body text stays light grey (`text-secondary` `#ABAFB3`) or muted grey (`text-muted` `#7B8C9D`). Large display headings may use the red gradient words (`.text-gradient-aurora`, `.text-gradient-soft`).
 
 ## Editing content
 

@@ -53,7 +53,7 @@ export default function Hero() {
         className="pointer-events-none absolute left-1/2 top-1/2 -z-[1] h-[42rem] w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-70"
         style={{
           background:
-            'radial-gradient(circle, rgba(124,58,237,0.16) 0%, rgba(34,211,238,0.07) 38%, transparent 68%)',
+            'radial-gradient(circle, rgba(208,38,38,0.18) 0%, rgba(227,62,62,0.06) 38%, transparent 68%)',
         }}
       />
 
@@ -63,8 +63,8 @@ export default function Hero() {
       >
         <div className="relative max-w-[46rem]">
           <Reveal y={18}>
-            <div className="glass-chip inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-mist/75">
-              <span className="h-1.5 w-1.5 rounded-full bg-cyan-300 shadow-[0_0_12px_2px_rgba(34,211,238,0.85)]" />
+            <div className="glass-chip inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-secondary">
+              <span className="h-1.5 w-1.5 rounded-full bg-accent-bright shadow-[0_0_12px_2px_rgba(227,62,62,0.85)]" />
               {siteConfig.brand} · App studio
             </div>
           </Reveal>
@@ -84,12 +84,12 @@ export default function Hero() {
             as="p"
             delay={0.18}
             y={24}
-            className="mt-6 max-w-xl text-[0.975rem] leading-relaxed text-mist/62 sm:mt-7 sm:text-lg"
+            className="mt-6 max-w-xl text-[0.975rem] leading-relaxed text-secondary sm:mt-7 sm:text-lg"
           >
             A closer look at the mobile and web apps built by our team — from the{' '}
-            <span className="text-mist/90">Townzy</span> family to{' '}
-            <span className="text-mist/90">Ride</span> and{' '}
-            <span className="text-mist/90">Business</span>.
+            <span className="text-mist">Townzy</span> family to{' '}
+            <span className="text-mist">Ride</span> and{' '}
+            <span className="text-mist">Business</span>.
           </Reveal>
 
           <Reveal
@@ -123,10 +123,10 @@ export default function Hero() {
           <Reveal
             delay={0.42}
             y={14}
-            className="mt-10 hidden items-center gap-4 text-[0.68rem] font-semibold uppercase tracking-[0.24em] text-mist/38 sm:flex"
+            className="mt-10 hidden items-center gap-4 text-[0.68rem] font-semibold uppercase tracking-[0.24em] text-muted sm:flex"
           >
-            <span className="relative h-8 w-[1.15rem] rounded-full border border-white/20">
-              <span className="absolute left-1/2 top-1.5 h-1.5 w-0.5 -translate-x-1/2 rounded-full bg-cyan-300/80" />
+            <span className="relative h-8 w-[1.15rem] rounded-full border border-secondary/50">
+              <span className="absolute left-1/2 top-1.5 h-1.5 w-0.5 -translate-x-1/2 rounded-full bg-accent-icon/90" />
             </span>
             Scroll to explore
           </Reveal>

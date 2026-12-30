@@ -42,7 +42,7 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
   const flipped = manualFlipped || hoverFlipped || focusFlipped;
   const tiltEnabled = finePointer && !reduceMotion;
 
-  const accent = app.accentColor || '#22D3EE';
+  const accent = app.accentColor || '#D02626';
   const accentRgb = hexToRgb(accent);
   const description = hasText(app.description) ? app.description.trim() : '';
   const number = String(index + 1).padStart(2, '0');
@@ -264,12 +264,12 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
             <div aria-hidden="true" className="flip-spotlight" />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-6 top-0 z-10 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent"
+              className="pointer-events-none absolute inset-x-6 top-0 z-10 h-px bg-gradient-to-r from-transparent via-mist/25 to-transparent"
             />
 
             <div className="relative z-10 flex h-full flex-col">
               <div className="flex items-center justify-between gap-3">
-                <span className="glass-chip inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-mist/72">
+                <span className="glass-chip inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-secondary">
                   <span
                     aria-hidden="true"
                     className="h-1.5 w-1.5 rounded-full"
@@ -277,12 +277,12 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
                   />
                   {app.group}
                 </span>
-                <span className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-mist/35">
-                  {number} <span className="text-mist/20">/</span> {totalLabel}
+                <span className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-muted">
+                  {number} <span className="text-muted/60">/</span> {totalLabel}
                 </span>
               </div>
 
-              <div className="relative mt-3 min-h-[7.25rem] flex-1 overflow-hidden rounded-[1.2rem] border border-white/10 bg-[#080b22] shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
+              <div className="relative mt-3 min-h-[7.25rem] flex-1 overflow-hidden rounded-[1.2rem] border border-line bg-card shadow-[inset_0_1px_0_rgba(240,242,245,0.06)]">
                 <ScreenshotSurface app={app} variant="card" eager={index < 3} />
               </div>
 
@@ -290,7 +290,7 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
                 <h3 className="text-balance font-display text-[1.5rem] font-semibold leading-[1.04] tracking-[-0.04em] text-mist">
                   {app.name}
                 </h3>
-                <span className="glass-chip inline-flex shrink-0 items-center gap-1.5 rounded-full px-2.5 py-1.5 text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-mist/58">
+                <span className="glass-chip inline-flex shrink-0 items-center gap-1.5 rounded-full px-2.5 py-1.5 text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-secondary">
                   <RotateCw aria-hidden="true" size={12} strokeWidth={2.1} />
                   Flip
                 </span>
@@ -314,12 +314,12 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
             </span>
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-6 top-0 z-10 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent"
+              className="pointer-events-none absolute inset-x-6 top-0 z-10 h-px bg-gradient-to-r from-transparent via-mist/25 to-transparent"
             />
 
             <div className="relative z-10 flex h-full flex-col">
               <div className="flex items-center justify-between gap-3">
-                <span className="glass-chip inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-mist/72">
+                <span className="glass-chip inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-secondary">
                   <span
                     aria-hidden="true"
                     className="h-1.5 w-1.5 rounded-full"
@@ -327,8 +327,8 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
                   />
                   {app.group}
                 </span>
-                <span className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-mist/35">
-                  {number} <span className="text-mist/20">/</span> {totalLabel}
+                <span className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-muted">
+                  {number} <span className="text-muted/60">/</span> {totalLabel}
                 </span>
               </div>
 
@@ -340,14 +340,14 @@ export default function AppFlipCard({ app, index = 0, total = 9 }) {
                 <p
                   className={cx(
                     'text-[0.92rem] leading-relaxed',
-                    description ? 'text-mist/68' : 'italic text-mist/42',
+                    description ? 'text-secondary' : 'italic text-muted',
                   )}
                 >
                   {description || 'Description coming soon.'}
                 </p>
               </div>
 
-              <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
+              <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-line pt-4">
                 <AppLinkButton app={app} size="sm" tabIndex={flipped ? 0 : -1} />
                 <Button
                   variant="ghost"
